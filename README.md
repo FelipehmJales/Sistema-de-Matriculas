@@ -12,7 +12,7 @@
 
 ## Informações do Projeto
 
-* **Aluno:** [FelipehmJales](https://github.com/FelipehmJales)
+* **Aluno:** [Felipe Henrique Moreira Jales](https://github.com/FelipehmJales)
 * **Curso:** Ciência da Computação — PUC Minas
 * **Disciplina:** Desenvolvimento de Interfaces Web (DIW)
 * **Professor:** João Paulo Carneiro Aramuni
