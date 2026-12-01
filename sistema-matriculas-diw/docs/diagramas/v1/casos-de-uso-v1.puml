@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor Secretaria
+actor Aluno
+actor Professor
+actor "Sistema de Cobranças" as Cobrancas
+
+rectangle "Sistema de Matrículas Universitárias (v1)" {
+  usecase "UC01 - Autenticar Usuário" as UC01
+  usecase "UC02 - Gerar Currículo Semestral" as UC02
+  usecase "UC03 - Manter Cursos, Disciplinas, Professores e Alunos" as UC03
+  usecase "UC04 - Realizar Matrícula (4 Obrig. + 2 Opt.)" as UC04
+  usecase "UC05 - Cancelar Matrícula" as UC05
+  usecase "UC06 - Notificar Sistema de Cobranças" as UC06
+  usecase "UC07 - Consultar Alunos Matriculados" as UC07
+}
+
+Secretaria --> UC01
+Secretaria --> UC02
+Secretaria --> UC03
+
+Aluno --> UC01
+Aluno --> UC04
+Aluno --> UC05
+
+Professor --> UC01
+Professor --> UC07
+
+UC04 ..> UC06 : <<include>>
+UC06 --> Cobrancas
+@enduml
